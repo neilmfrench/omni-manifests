@@ -37,6 +37,10 @@ patches:
   - name: disable-hostdns-forwarding
     file: patches/disable-hostdns-forwarding.yaml
 
+    # GC images before ceph's mon_data_avail_warn (30% free) fires MON_DISK_LOW
+  - name: kubelet-image-gc
+    file: patches/kubelet-image-gc.yaml
+
 systemExtensions:
   - siderolabs/iscsi-tools
   - siderolabs/util-linux-tools
