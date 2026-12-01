@@ -1,0 +1,7 @@
+apiVersion: v1alpha1
+kind: EthernetConfig
+name: enp2s0
+features:
+  tx-scatter-gather: false
+  tx-tcp-segmentation: false
+  tx-tcp6-segmentation: false

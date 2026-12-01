@@ -82,6 +82,8 @@ patches:
   # single mount here for my backup drive
   - file: patches/existing-volume-config.yaml
   - file: patches/mount-backup-drive.yaml
+  - name: dell-nic-offloads
+    file: patches/dell-nic-offloads.yaml
 ---
 kind: Machine
 name: dc1990b4-74cc-4c07-9713-86fd539c97f9
