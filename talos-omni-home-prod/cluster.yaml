@@ -63,16 +63,25 @@ kind: Machine
 name: 4c4c4544-0035-3410-8031-c4c04f354b33
 install:
   disk: /dev/nvme0n1
+patches:
+  - name: dell-nic-offloads
+    file: patches/dell-nic-offloads.yaml
 ---
 kind: Machine
 name: 4c4c4544-0039-4e10-8031-c3c04f354b33
 install:
   disk: /dev/nvme0n1
+patches:
+  - name: dell-nic-offloads
+    file: patches/dell-nic-offloads.yaml
 ---
 kind: Machine
 name: 4c4c4544-005a-4610-8031-b2c04f354b33
 install:
   disk: /dev/nvme0n1
+patches:
+  - name: dell-nic-offloads
+    file: patches/dell-nic-offloads.yaml
 ---
 kind: Machine
 name: 4c4c4544-0058-4610-8031-c6c04f354b33
