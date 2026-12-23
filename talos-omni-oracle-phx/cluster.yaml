@@ -3,7 +3,7 @@ name: oracle-phx-dev
 kubernetes:
   version: v1.35.0
 talos:
-  version: v1.12.0
+  version: v1.15.0
 features:
   backupConfiguration:
     interval: 8h0m0s
