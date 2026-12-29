@@ -1,7 +1,7 @@
 kind: Cluster
 name: oracle-phx-dev
 kubernetes:
-  version: v1.35.0
+  version: v1.37.4
 talos:
   version: v1.15.0
 features:

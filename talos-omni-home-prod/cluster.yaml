@@ -1,9 +1,9 @@
 kind: Cluster
 name: production
 kubernetes:
-  version: v1.35.0
+  version: v1.37.4
 talos:
-  version: v1.12.2
+  version: v1.15.0
 features:
   backupConfiguration:
     interval: 8h0m0s
@@ -44,6 +44,7 @@ patches:
 systemExtensions:
   - siderolabs/iscsi-tools
   - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
 ---
 kind: ControlPlane
 machines:
@@ -63,6 +64,11 @@ kind: Machine
 name: 4c4c4544-0035-3410-8031-c4c04f354b33
 install:
   disk: /dev/nvme0n1
+systemExtensions:
+  - siderolabs/iscsi-tools
+  - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
+  - siderolabs/realtek-firmware
 patches:
   - name: dell-nic-offloads
     file: patches/dell-nic-offloads.yaml
@@ -71,6 +77,11 @@ kind: Machine
 name: 4c4c4544-0039-4e10-8031-c3c04f354b33
 install:
   disk: /dev/nvme0n1
+systemExtensions:
+  - siderolabs/iscsi-tools
+  - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
+  - siderolabs/realtek-firmware
 patches:
   - name: dell-nic-offloads
     file: patches/dell-nic-offloads.yaml
@@ -79,6 +90,11 @@ kind: Machine
 name: 4c4c4544-005a-4610-8031-b2c04f354b33
 install:
   disk: /dev/nvme0n1
+systemExtensions:
+  - siderolabs/iscsi-tools
+  - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
+  - siderolabs/realtek-firmware
 patches:
   - name: dell-nic-offloads
     file: patches/dell-nic-offloads.yaml
@@ -87,6 +103,11 @@ kind: Machine
 name: 4c4c4544-0058-4610-8031-c6c04f354b33
 install:
   disk: /dev/nvme0n1
+systemExtensions:
+  - siderolabs/iscsi-tools
+  - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
+  - siderolabs/realtek-firmware
 patches:
   # single mount here for my backup drive
   - file: patches/existing-volume-config.yaml
@@ -98,3 +119,8 @@ kind: Machine
 name: dc1990b4-74cc-4c07-9713-86fd539c97f9
 install:
   disk: /dev/nvme0n1
+systemExtensions:
+  - siderolabs/iscsi-tools
+  - siderolabs/util-linux-tools
+  - siderolabs/intel-ucode
+  - siderolabs/i915
